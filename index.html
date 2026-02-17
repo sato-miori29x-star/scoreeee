@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>解析</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    #container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    #frame {
+      width: 250px;
+      height: 250px;
+      border: 2px solid white;
+      margin-bottom: 40px;
+      display: none;
+    }
+
+    #text {
+      font-size: 45px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="container">
+  <div id="frame"></div>
+  <div id="text">解析中...</div>
+</div>
+
+<script>
+  let text = document.getElementById("text");
+  let frame = document.getElementById("frame");
+
+  setTimeout(() => {
+    frame.style.display = "block";
+    let score = Math.floor(Math.random() * 101);
+    text.innerHTML = "あなたの数値は " + score + " 点です";
+  }, 2000);
+</script>
+
+</body>
+</html>
